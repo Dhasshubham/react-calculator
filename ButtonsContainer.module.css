@@ -1,0 +1,65 @@
+@keyframes bounce {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.buttonsContainer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.button{
+    width: 45px;
+    height: 45px;
+    margin: 3px;
+    font-size: 18px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+.button:hover {
+  background-color: #4a8b9a;
+}
+
+.button:hover {
+  background-color: #ccc;
+}
+
+.button:active {
+  transform: scale(0.95);
+}
+
+/* Special Buttons */
+.operator {
+  background-color: #ff9800;
+  color: white;
+}
+
+.equals {
+  background-color: #4caf50;
+  color: white;
+}
+
+.clear {
+  background-color: #f44336;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .button {
+    padding: 14px;
+    font-size: 1.2rem;
+  }
+
+  .buttonsContainer {
+    gap: 8px;
+  }
+
+  .display {
+    font-size: 1.5rem;
+  }
+}

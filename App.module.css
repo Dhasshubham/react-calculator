@@ -1,0 +1,12 @@
+.calculator{
+  width: 200px;
+  margin: 50px auto;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+}
+
+
